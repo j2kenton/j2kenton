@@ -168,17 +168,34 @@ A Google Workspace add-on that makes it easy to turn emails into calendar events
 
 ## Live Call Assistant - Real-Time Help During Calls
 
-A toolkit that lets Claude Code listen along to your calls as they happen, using the live transcript from Wispr Flow on a computer, or, on an Android phone, the phone's own call recordings, transcribed on the phone with Whisper as the call goes. When you're stuck, type any key and it answers the question you were just asked, straight from your own notes, or looks it up on the web. Or let it listen to a family call and suggest a funny line now and then. Mix and match: notes first, then the web, with jokes only when nothing else needs answering. Each use is a short skill on top of the same listening engine, so it's easy to build your own.
+A toolkit that follows your calls as they happen. On Windows, it uses a live Wispr Flow transcript with Claude Code, Codex CLI, or Antigravity CLI. On Android, Claude Code follows phone recordings transcribed locally with Whisper. Type a character and press Enter for help, or let it chime in as the conversation develops. You can combine skills for web research, mock interview coaching, negotiation, and jokes. Claude Code can also answer from your own notes.
 
 - Source: [j2kenton/live-call-assistant](https://github.com/j2kenton/live-call-assistant)
 
 <br>
 
-**JavaScript · NodeJS · ClaudeCode · AI · Whisper · Android**
+**JavaScript · Node.js · Claude Code · Codex CLI · Antigravity CLI · Wispr Flow · Whisper · Android**
 
 <br>
 
 ![Live Call Assistant - /call-jokes suggesting a line during a call](https://raw.githubusercontent.com/j2kenton/live-call-assistant/main/docs/images/call-jokes-example.png)
+
+---
+
+## Entwined: Masters of the Rift
+
+An offline creature-battling adventure built in Python. Choose from six heroes, befriend wild creatures, and battle through the Citadel, where every floor has its own puzzle. The game draws pixel art directly in supported terminals using Sixel and offers a retro display mode. It runs on Windows, macOS, and Linux using Python's standard library.
+
+- [Source on GitHub](https://github.com/j2kenton/entwined)
+- [Download the latest release](https://github.com/j2kenton/entwined/releases/latest)
+
+<br>
+
+**Python · Sixel graphics · Terminal game**
+
+<br>
+
+![Entwined screenshot showing a creature battle in the terminal](https://raw.githubusercontent.com/j2kenton/entwined/master/screens/battle.png)
 
 ---
 

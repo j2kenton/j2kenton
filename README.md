@@ -182,6 +182,22 @@ A toolkit that follows your calls as they happen. On Windows, it uses a live Wis
 
 ---
 
+## Android Secretary - A Personal Assistant for Your Phone's Notifications
+
+A rules engine that runs on an Android phone itself (in Termux), with Claude for the judgement calls. It turns the notification shade into a handful of cards you can act on in one tap: a reply typed in and ready to send, an appointment ready for the calendar, a school item ready to forward to your partner. It reads the silent class and community groups you never open and surfaces only what you must act on, wakes the phone for a genuinely urgent message from family (and keeps quiet when it's not), and writes one morning summary. It never sends, approves or deletes anything by itself. Personal data stays in git-ignored files, with a test that fails if anything private slips into the code.
+
+- Source: [j2kenton/android-secretary](https://github.com/j2kenton/android-secretary)
+
+<br>
+
+**Python · Android · Termux · ClaudeCode · AI**
+
+<br>
+
+<img src="https://raw.githubusercontent.com/j2kenton/android-secretary/main/screenshots/screenshot-1.png" width="360" alt="Android Secretary - morning summary and cards in the notification shade">
+
+---
+
 ## Entwined: Masters of the Rift
 
 An offline creature-battling adventure built in Python. Choose from six heroes, befriend wild creatures, and battle through the Citadel, where every floor has its own puzzle. The game draws pixel art directly in supported terminals using Sixel and offers a retro display mode. It runs on Windows, macOS, and Linux using Python's standard library.
@@ -196,19 +212,3 @@ An offline creature-battling adventure built in Python. Choose from six heroes, 
 <br>
 
 ![Entwined screenshot showing a creature battle in the terminal](https://raw.githubusercontent.com/j2kenton/entwined/master/screens/battle.png)
-
----
-
-## Android Secretary - A Personal Assistant for Your Phone's Notifications
-
-A rules engine that runs on an Android phone itself (in Termux), with Claude for the judgement calls. It turns the notification shade into a handful of cards you can act on in one tap: a reply typed in and ready to send, an appointment ready for the calendar, a school item ready to forward to your partner. It reads the silent class and community groups you never open and surfaces only what you must act on, wakes the phone for a genuinely urgent message from family (and keeps quiet when it's not), and writes one morning summary. It never sends, approves or deletes anything by itself. Personal data stays in git-ignored files, with a test that fails if anything private slips into the code.
-
-- Source: [j2kenton/android-secretary](https://github.com/j2kenton/android-secretary)
-
-<br>
-
-**Python · Android · Termux · ClaudeCode · AI**
-
-<br>
-
-<img src="https://raw.githubusercontent.com/j2kenton/android-secretary/main/screenshots/screenshot-1.png" width="360" alt="Android Secretary - morning summary and cards in the notification shade">

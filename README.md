@@ -212,3 +212,20 @@ An offline creature-battling adventure built in Python. Choose from six heroes, 
 <br>
 
 ![Entwined screenshot showing a creature battle in the terminal](https://raw.githubusercontent.com/j2kenton/entwined/master/screens/battle.png)
+
+---
+
+## Screen Session Timer
+
+A Windows screen-time timer with one countdown for Roblox and Chrome video playback on YouTube, YouTube Kids, and Netflix. It has a movable overlay, parent PIN controls, and a configurable cutoff that puts the PC to sleep.
+
+- [Source on GitHub](https://github.com/j2kenton/screen-session-timer)
+- [Download for Windows (x64)](https://github.com/j2kenton/screen-session-timer/releases/latest/download/Screen-Session-Timer-Windows-x64.zip)
+
+<br>
+
+**C# · Windows Forms · JavaScript · Chrome Extension**
+
+<br>
+
+![Screen Session Timer overlay showing 36:52 remaining in Roblox](https://raw.githubusercontent.com/j2kenton/screen-session-timer/v0.1.0/docs/screenshot.png)

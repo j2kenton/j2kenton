@@ -228,4 +228,4 @@ A Windows screen-time timer with one countdown for Roblox and Chrome video playb
 
 <br>
 
-![Screen Session Timer overlay showing 36:52 remaining in Roblox](https://raw.githubusercontent.com/j2kenton/screen-session-timer/v0.1.0/docs/screenshot.png)
+![Screen Session Timer Windows overlay showing 36:52 remaining in a staged game](https://raw.githubusercontent.com/j2kenton/screen-session-timer/d47374b5193fb7770de3a65c1899cbfe31b70503/docs/screenshot-windows.jpg)

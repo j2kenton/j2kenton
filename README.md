@@ -217,7 +217,7 @@ An offline creature-battling adventure built in Python. Choose from six heroes, 
 
 ## Screen Session Timer
 
-A screen-time timer for Windows and Android with a countdown overlay, configurable limits, and optional spoken reminders. Windows tracks Roblox and video playback in Chrome and can put the PC to sleep. Android tracks games and supported video apps in the foreground and can lock the phone.
+A screen-time timer for Windows and Android with a movable countdown and optional spoken reminders. Parents can set separate session limits, a daily budget, and bedtime hours. Windows tracks Roblox and video playback in Chrome and can put the PC to sleep. Android tracks games and supported video apps in the foreground and can lock the phone.
 
 - [Source on GitHub](https://github.com/j2kenton/screen-session-timer)
 - [Download for Windows (x64)](https://github.com/j2kenton/screen-session-timer/releases/latest/download/Screen-Session-Timer-Windows-x64.zip)

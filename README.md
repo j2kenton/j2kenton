@@ -230,5 +230,3 @@ A screen-time timer for Windows and Android with a movable countdown and optiona
 <br>
 
 ![Screen Session Timer Windows overlay showing 36:52 remaining in a staged game](https://raw.githubusercontent.com/j2kenton/screen-session-timer/d47374b5193fb7770de3a65c1899cbfe31b70503/docs/screenshot-windows.jpg)
-
-![Screen Session Timer Android countdown showing 59:55 remaining over a staged video](https://raw.githubusercontent.com/j2kenton/screen-session-timer/d47374b5193fb7770de3a65c1899cbfe31b70503/docs/screenshot-android.jpg)

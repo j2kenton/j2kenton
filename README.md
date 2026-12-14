@@ -168,9 +168,10 @@ A Google Workspace add-on that makes it easy to turn emails into calendar events
 
 ## Live Call Assistant - Real-Time Help During Calls
 
-A toolkit that follows your calls as they happen. On Windows, it uses a live Wispr Flow transcript with Claude Code, Codex CLI, or Antigravity CLI. On Android, Claude Code follows phone recordings transcribed locally with Whisper. Type a character and press Enter for help, or let it chime in as the conversation develops. You can combine skills for web research, mock interview coaching, negotiation, and jokes. Claude Code can also answer from your own notes.
+A toolkit that follows your calls as they happen. On Windows, it uses a live Wispr Flow transcript with Claude Code, Codex CLI, or Antigravity CLI. On Android, Whisper transcribes recorded phone calls locally. Run Claude Code or Codex CLI in Termux, or run Antigravity CLI in Ubuntu under Termux. Type a character and press Enter for help, or let it chime in as the conversation develops. You can combine skills for web research, mock interview coaching, negotiation, and jokes. Claude Code can also answer from your own notes.
 
 - Source: [j2kenton/live-call-assistant](https://github.com/j2kenton/live-call-assistant)
+- [Android setup for Claude Code, Codex CLI, and Antigravity CLI](https://github.com/j2kenton/live-call-assistant/blob/main/docs/phone.md)
 
 <br>
 
